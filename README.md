@@ -2,15 +2,22 @@
 
 Dépôt public de distribution des applications Android COMASSEL (`prodRelease`).
 
-Page unique (dernières versions + archives cumulées) : https://github.com/comassel/apps/releases/tag/mobile-v1.0.1
+Page unique (dernières versions + archives) : https://github.com/comassel/apps/releases/tag/mobile-v1.0.1
 
-## Dernières versions (`14/12/2026 09:23 UTC`)
+## Dernières versions (`15/12/2026 04:39 UTC`)
 
-| Application | Version | Taille | SHA-256 | Téléchargement |
-| --- | --- | --- | --- | --- |
-| **COMASSEL Services** (`com.comasselservices.app`) | `v1.0.1+2` | 122.9 Mo | `988fafd913bf…` | [comassel-services-v1.0.1-prod.apk](https://github.com/comassel/apps/releases/download/mobile-v1.0.1/comassel-services-v1.0.1-prod.apk) |
-| **COMASSEL Pro** (`com.comassel.pro`) | `v1.0.1+2` | 131.9 Mo | `0c3c57300737…` | [comassel-pro-v1.0.1-prod.apk](https://github.com/comassel/apps/releases/download/mobile-v1.0.1/comassel-pro-v1.0.1-prod.apk) |
+> Pour les téléphones Android récents, privilégiez la variante **ARM64 recommandé** (fichier ~2× plus léger).
 
-## Politique de versions cumulatives
+| Application | Version | Variante | Taille | SHA-256 | Téléchargement |
+| --- | --- | --- | --- | --- | --- |
+| **COMASSEL Services** (`com.comasselservices.app`) | `v1.0.1+3` | ARM64 recommandé | 75.8 Mo | `f645c40711ff…` | [comassel-services-v1.0.1-b3-arm64-prod.apk](https://github.com/comassel/apps/releases/download/mobile-v1.0.1/comassel-services-v1.0.1-b3-arm64-prod.apk) |
+| **COMASSEL Services** (`com.comasselservices.app`) | `v1.0.1+3` | Universel (arm64 + armv7) | 123.0 Mo | `a3eb6c61a3ed…` | [comassel-services-v1.0.1-b3-prod.apk](https://github.com/comassel/apps/releases/download/mobile-v1.0.1/comassel-services-v1.0.1-b3-prod.apk) |
+| **COMASSEL Pro** (`com.comassel.pro`) | `v1.0.1+3` | Universel (arm64 + armv7) | 131.9 Mo | `ec614500d0f3…` | [comassel-pro-v1.0.1-b3-prod.apk](https://github.com/comassel/apps/releases/download/mobile-v1.0.1/comassel-pro-v1.0.1-b3-prod.apk) |
+| **COMASSEL Pro** (`com.comassel.pro`) | `v1.0.1+3` | ARM64 recommandé | 81.2 Mo | `4d4feeccbc8b…` | [comassel-pro-v1.0.1-b3-arm64-prod.apk](https://github.com/comassel/apps/releases/download/mobile-v1.0.1/comassel-pro-v1.0.1-b3-arm64-prod.apk) |
 
-Ce lien unique reste permanent pour toutes les futures livraisons : à chaque nouveau build (`vX.Y.Z+N`), les nouveaux APK sont ajoutés ici avec leur numéro de version dans le nom du fichier (`comassel-services-vX.Y.Z-bN-prod.apk` / `comassel-pro-vX.Y.Z-bN-prod.apk`), tandis que les anciennes versions restent archivées ci-dessous sur cette même page.
+## Archives des versions précédentes
+
+Les builds précédents restent conservés ci-dessous pour historique ou retour arrière :
+
+- [comassel-pro-v1.0.1-prod.apk](https://github.com/comassel/apps/releases/download/mobile-v1.0.1/comassel-pro-v1.0.1-prod.apk) (131.9 Mo)
+- [comassel-services-v1.0.1-prod.apk](https://github.com/comassel/apps/releases/download/mobile-v1.0.1/comassel-services-v1.0.1-prod.apk) (122.9 Mo)
